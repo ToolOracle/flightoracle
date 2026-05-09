@@ -1,6 +1,5 @@
 {
   "name": "FlightOracle",
-<<<<<<< Updated upstream
   "description": "Flight Intelligence \u2014 live status, search, airport info, airline data, delay predictions via MCP",
   "repository": "https://github.com/ToolOracle/flightoracle",
   "endpoint": "https://tooloracle.io/flight/mcp/",
@@ -13,9 +12,3 @@
     "ai-agent"
   ]
 }
-=======
-  "description": "Flight Intelligence MCP \u2014 search, cheapest dates, multi-city, airline compare",
-  "endpoint": "https://tooloracle.io/x402/flight/mcp/",
-  "transport": "streamable-http"
-}
->>>>>>> Stashed changes
